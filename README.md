@@ -1,0 +1,33 @@
+# Yves Angello Cesar
+
+**Développeur Flutter · Flutter developer**
+
+[Français](#français) · [English](#english)
+
+## Français
+
+Je développe des applications mobiles avec Flutter. Je m'intéresse aussi à l'intelligence artificielle et, plus récemment, aux systèmes embarqués, une nouvelle passion née avec BlindStorm.
+
+J'aime les outils qui restent utiles sans connexion Internet et qui répondent à des besoins concrets en Haïti.
+
+### Projet phare
+
+**BlindStorm** · [Démo en ligne](https://blindstorm-lanterne.pages.dev)
+
+Détection de présence pour les équipes de secours, sans secteur ni réseau mobile. Une sonde analyse ses capteurs avec un modèle TinyML et transmet ses alertes par LoRa ou USB à une application Flutter. Réalisé à deux pour l'Ayiti AI Hackathon 2026.
+
+`Flutter` `C++` `Python` `TinyML` `LoRa`
+
+## English
+
+I build mobile apps with Flutter. I am also interested in artificial intelligence and, more recently, embedded systems, a new passion that started with BlindStorm.
+
+I like tools that stay useful without an Internet connection and that meet real needs in Haiti.
+
+### Featured project
+
+**BlindStorm** · [Live demo](https://blindstorm-lanterne.pages.dev)
+
+Presence detection for rescue teams working without mains power or mobile coverage. A probe analyzes its sensors with a TinyML model and sends alerts over LoRa or USB to a Flutter app. Built by a team of two for the Ayiti AI Hackathon 2026.
+
+`Flutter` `C++` `Python` `TinyML` `LoRa`
