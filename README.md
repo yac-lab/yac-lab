@@ -18,7 +18,7 @@ Détection de présence pour les équipes de secours, sans secteur ni réseau mo
 
 `Flutter` `C++` `Python` `TinyML` `LoRa`
 
-**DevFlow** · [Code source](https://github.com/yac-lab/devflow-flashcards)
+**DevFlow** · [Démo en ligne](https://yac-lab.github.io/devflow-flashcards/) · [Code source](https://github.com/yac-lab/devflow-flashcards)
 
 Application de flashcards pour réviser Flutter, Dart et Android, utilisable hors ligne. Réalisée à trois avec Wanguy Calvert et Scarline Joseph ; je me suis occupé des données, du stockage local et de la gestion d'état.
 
@@ -38,7 +38,7 @@ Presence detection for rescue teams working without mains power or mobile covera
 
 `Flutter` `C++` `Python` `TinyML` `LoRa`
 
-**DevFlow** · [Source code](https://github.com/yac-lab/devflow-flashcards)
+**DevFlow** · [Live demo](https://yac-lab.github.io/devflow-flashcards/) · [Source code](https://github.com/yac-lab/devflow-flashcards)
 
 Flashcard app for reviewing Flutter, Dart and Android, usable offline. Built by a team of three with Wanguy Calvert and Scarline Joseph; I worked on data, local storage and state management.
 
